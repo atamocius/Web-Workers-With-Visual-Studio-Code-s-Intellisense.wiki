@@ -12,7 +12,9 @@ There were 2 main causes to my issues:
 
     * In `lib.d.ts`, it is defined as
 
-        https://gist.github.com/27dbeaac2f25b634ca38bcc24b1ccb0c
+        ```typescript
+        declare function postMessage(message: any, targetOrigin: string, transfer?: any[]): void;
+        ```
 
     * In `lib.webworker.d.ts`, it is defined as
 
