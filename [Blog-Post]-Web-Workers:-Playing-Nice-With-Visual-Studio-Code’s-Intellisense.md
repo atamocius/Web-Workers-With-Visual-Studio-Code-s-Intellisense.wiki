@@ -186,4 +186,4 @@ However, I do see the strength in structuring TypeScript code this way. I serend
 
 ### Repository
 
-The repository for the sample application can be found here: [https://github.com/antonmata/Web-Workers-With-Visual-Studio-Code-s-Intellisense](https://github.com/antonmata/Web-Workers-With-Visual-Studio-Code-s-Intellisense)
+The repository for the sample application can be found here: [https://github.com/atamocius/Web-Workers-With-Visual-Studio-Code-s-Intellisense](https://github.com/antonmata/Web-Workers-With-Visual-Studio-Code-s-Intellisense)
