@@ -40,7 +40,23 @@ After spending the better part of a day scouring the Internet, I never found an 
 
 ### The File Structure:
 
-https://gist.github.com/6e07f1f8d6f8f1fafe1ab334b0bf85e2
+```
+📄 index.html
+📄 webpack.config.js
+📂 config/
+    📄 browser.webpack.config.js
+    📄 workers.webpack.config.js
+📂 js/
+    📂 browser/
+        📄 index.ts
+        📄 tsconfig.json
+    📂 common/
+        📄 CalculatePi.ts
+        📄 tsconfig.json
+    📂 workers/
+        📄 Pi.worker.ts
+        📄 tsconfig.json
+```
 
 Looking at the structure, there are 2 things that stand out:
 
