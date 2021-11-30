@@ -174,7 +174,9 @@ Looking at the structure, there are 2 things that stand out:
 
 The web worker scripts are compiled into their separate JavaScript files. Using them is as simple as using the standard way of instantiating a worker object:
 
-https://gist.github.com/dcfdd0656c8e98895fbcad30ec621d3b
+```typescript
+let piWorker = new Worker("dist/js/pi.worker.js");
+```
 
 ## Conclusion
 
