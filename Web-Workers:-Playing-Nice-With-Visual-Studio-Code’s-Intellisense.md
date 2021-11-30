@@ -1,5 +1,3 @@
-# Web Workers: Playing Nice With Visual Studio Code’s Intellisense
-
 Have you recently tried writing a Web Worker using TypeScript on Visual Studio Code? I don't know about you, but I sure had a bad experience with the intellisense and in compiling the code.
 
 VS Code is a great editor and TypeScript is a very powerful superset of JavaScript, but like any piece of software, they have their quirks. This is my attempt at taming one such quirk in order to write web workers peacefully. :wink:
